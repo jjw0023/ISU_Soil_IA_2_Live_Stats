@@ -1,0 +1,41 @@
+<style>
+  body {
+    font-family: Calibri, Arial, sans-serif;
+    background: #ffffff;
+
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    /* ^ cards will never shrink below 260px */
+
+    gap: 20px;
+    padding: 20px;
+    justify-items: center;
+  }
+
+  .column {
+    /* Not needed when using grid layout */
+    display: contents;
+  }
+
+  .card {
+    background: white;
+    padding: 10px 15px;
+    border-radius: 8px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    text-align: center;
+    width: 100%;
+    max-width: 330px;  /* optional ceiling so they don’t stretch too wide */
+  }
+
+  .label {
+    font-size: 14px;
+    color: #555;
+    margin-bottom: 5px;
+  }
+
+  .value {
+    font-size: 28px;
+    font-weight: bold;
+    color: #000;
+  }
+</style>
